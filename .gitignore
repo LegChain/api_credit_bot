@@ -1,0 +1,15 @@
+# 환경 변수 (API 키)
+.env
+
+# 가상환경
+.venv/
+
+# 로그
+logs/
+
+# PID 파일
+.bot.pid
+
+# IDE
+.idea/
+__pycache__/
